@@ -31,7 +31,7 @@ The goal is to support data-driven decision-making for NGOs, policymakers, and l
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/sdg2-food-security.git
+   git clone https://github.com/Melanie-mor/sdg2-food-security.git
    cd sdg2-food-security
 pip install -r requirements.txt
 jupyter notebook SDG2_FoodSecurity.ipynb
